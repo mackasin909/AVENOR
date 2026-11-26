@@ -7,6 +7,7 @@ import { getCurrentUser } from '@/lib/auth';
 import { getFavoriteIds } from '@/lib/cars';
 import CompareBar from '@/components/Compare/CompareBar';
 import RouteLoader from '@/components/RouteLoader/RouteLoader';
+import CookieNotice from '@/components/CookieNotice/CookieNotice';
 
 const manrope = localFont({
   src: [
@@ -40,6 +41,7 @@ export default async function RootLayout({ children }) {
             <main data-page-content>{children}</main>
             <CompareBar />
             <RouteLoader />
+            <CookieNotice />
           </FavoritesProvider>
         </SessionProvider>
       </body>
